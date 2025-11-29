@@ -1,0 +1,175 @@
+
+ТDB файл: db\multicomponent-databases\mc_fe_v2.059.pycalphad.tdb
+
+Фазы с ('CO', 'CR', 'SI') компонентами из ['SI', 'CR', 'CO']:
+  Фаза: LIQUID, Компоненты: AL, B, C, CO, CR, CU, FE, HF, LA, MN, MO, N, NB, NI, P, PD, S, SI, TI, V, W, Y
+  Фаза: FCC_A1, Компоненты: AL, B, C, CO, CR, CU, FE, H, HF, LA, MN, MO, N, NB, NI, O, P, PD, S, SI, TI, V, VA, W, Y
+  Фаза: BCC_A2, Компоненты: AL, B, C, CO, CR, CU, FE, H, HF, LA, MN, MO, N, NB, NI, O, P, PD, S, SI, TI, V, VA, W, Y
+  Фаза: BCC_DISL, Компоненты: AL, B, C, CO, CR, CU, FE, MN, MO, N, NB, NI, S, SI, TI, V, VA, W
+  Фаза: HCP_A3, Компоненты: AL, B, C, CO, CR, CU, FE, HF, MN, MO, N, NB, NI, O, PD, SI, TI, V, VA, W, Y
+  Фаза: ALPHA_MN, Компоненты: AL, C, CO, CR, CU, FE, MN, MO, N, NI, PD, SI, V, VA
+  Фаза: BETA_MN, Компоненты: AL, C, CO, CR, CU, FE, MN, MO, N, NI, PD, SI, V, VA
+  Фаза: BCC_B2, Компоненты: AL, C, CO, CR, FE, MN, MO, NI, SI, TI, VA
+  Фаза: G_PHASE, Компоненты: CO, CR, FE, MN, NB, NI, SI, TI
+  Фаза: LAVES_PHASE, Компоненты: CO, CR, FE, MN, MO, NB, NI, SI, TI, V, W
+  Фаза: MU_PHASE, Компоненты: CO, CR, FE, MN, MO, NB, NI, SI, W
+  Фаза: SIGMA, Компоненты: CO, CR, FE, MN, MO, NI, SI, V
+  Фаза: CEMENTITE, Компоненты: AL, B, C, CO, CR, CU, FE, MN, MO, N, NB, NI, SI, V, W
+  Фаза: KSI_CARBIDE, Компоненты: AL, C, CO, CR, CU, FE, MN, MO, NB, NI, SI, TI, V, VA, W
+  Фаза: M6C, Компоненты: C, CO, CR, FE, MO, NI, SI, V, W
+  Фаза: M7C3, Компоненты: C, CO, CR, FE, MN, MO, NI, SI, V, W
+  Фаза: EPS_CARB, Компоненты: AL, C, CO, CR, CU, FE, MN, MO, NB, NI, SI, TI, V, VA, W
+  Фаза: ETA_CARB, Компоненты: AL, C, CO, CR, CU, FE, MN, MO, NB, NI, SI, TI, V, VA, W
+  Фаза: FE24C10, Компоненты: AL, C, CO, CR, CU, FE, MN, MO, NB, NI, SI, TI, V, VA, W
+  Фаза: KSI_FE5C2, Компоненты: AL, C, CO, CR, CU, FE, MN, MO, NB, NI, SI, TI, V, VA, W
+
+Фазы с ('CR', 'SI') компонентами из ['SI', 'CR', 'CO']:
+  Фаза: CHI_A12, Компоненты: C, CR, FE, MO, NI, SI, VA, W
+  Фаза: R_PHASE, Компоненты: CR, FE, MN, MO, NI, SI
+  Фаза: CR3NI2SIN, Компоненты: C, CR, FE, MO, N, NI, SI
+
+Фазы с ('CO', 'SI') компонентами из ['SI', 'CR', 'CO']:
+  Фаза: MU_PHASE_I, Компоненты: CO, FE, MO, SI
+
+Фазы с ('CO', 'CR') компонентами из ['SI', 'CR', 'CO']:
+  Фаза: M23C6, Компоненты: B, C, CO, CR, FE, MN, MO, NI, V, W
+
+ТDB файл: db\multicomponent-databases\mc_ni_v2.034.pycalphad.tdb
+
+Фазы с ('CO', 'CR', 'SI') компонентами из ['SI', 'CR', 'CO']:
+  Фаза: LIQUID, Компоненты: AL, B, C, CO, CR, CU, FE, HF, LA, MN, MO, N, NB, NI, S, SI, TI, V, W, Y, ZR
+  Фаза: FCC_A1, Компоненты: AL, B, C, CO, CR, CU, FE, HF, LA, MN, MO, N, NB, NI, O, S, SI, TI, V, VA, W, Y, ZR
+  Фаза: BCC_A2, Компоненты: AL, B, C, CO, CR, CU, FE, HF, LA, MN, MO, N, NB, NI, O, S, SI, TI, V, VA, W, Y, ZR
+  Фаза: HCP_A3, Компоненты: AL, B, C, CO, CR, CU, FE, HF, MN, MO, N, NB, NI, O, SI, TI, V, VA, W, Y, ZR
+  Фаза: ALPHA_MN, Компоненты: AL, C, CO, CR, CU, FE, MN, MO, N, NI, SI, V, VA
+  Фаза: BETA_MN, Компоненты: AL, C, CO, CR, CU, FE, MN, MO, N, NI, SI, TI, V, VA
+  Фаза: GAMMA_PRIME, Компоненты: AL, CO, CR, FE, HF, MO, NB, NI, SI, TI, W, ZR
+  Фаза: G_PHASE, Компоненты: CO, CR, FE, MN, NB, NI, SI, TI
+  Фаза: LAVES, Компоненты: CO, CR, FE, MN, MO, NB, NI, SI, TI, W
+  Фаза: MU_PHASE, Компоненты: AL, CO, CR, FE, MN, MO, NB, NI, SI, W
+  Фаза: SIGMA, Компоненты: CO, CR, FE, MN, MO, NI, SI, TI, V, W
+  Фаза: CEMENTITE, Компоненты: AL, B, C, CO, CR, CU, FE, MN, MO, N, NB, NI, SI, V, W
+  Фаза: M6C, Компоненты: C, CO, CR, FE, MO, NI, SI, V, W
+  Фаза: M7C3, Компоненты: C, CO, CR, FE, MN, MO, NI, SI, V, W
+
+Фазы с ('CO', 'CR') компонентами из ['SI', 'CR', 'CO']:
+  Фаза: CHI_A12, Компоненты: C, CO, CR, FE, MO, NI, VA, W
+  Фаза: DELTA, Компоненты: AL, CO, CR, FE, MO, NB, NI, TI
+  Фаза: GAMMA_DP, Компоненты: AL, CO, CR, FE, MO, NB, NI, TI
+  Фаза: NIAL, Компоненты: AL, CO, CR, NI, TI, VA
+  Фаза: ETA, Компоненты: AL, CO, CR, FE, NB, NI, TI
+  Фаза: P_PHASE, Компоненты: CO, CR, MO, NI, W
+  Фаза: R_PHASE, Компоненты: CO, CR, FE, MN, MO, NI, W
+  Фаза: M23C6, Компоненты: B, C, CO, CR, FE, MN, MO, NI, V, W
+  Фаза: M2B, Компоненты: B, CO, CR, FE, MO, NI, W
+
+ТDB файл: db\multicomponent-databases\COST507.pycalphad.tdb
+
+Фазы с ('CR', 'SI') компонентами из ['SI', 'CR', 'CO']:
+  Фаза: LIQUID, Компоненты: AL, B, C, CE, CR, CU, FE, HF, LI, MG, MN, MO, N, NB, ND, NI, SI, SN, TA, TI, V, W, Y, ZN, ZR
+  Фаза: BCC_A2, Компоненты: AL, B, C, CE, CR, CU, FE, HF, LI, MG, MN, MO, N, NB, ND, NI, SI, SN, TA, TI, V, VA, W, Y, ZN, ZR
+  Фаза: BCC_B2, Компоненты: AL, CE, CR, CU, FE, HF, LI, MG, MN, MO, NB, ND, NI, SI, SN, TA, TI, V, VA, W, Y, ZN, ZR
+  Фаза: CBCC_A12, Компоненты: AL, CR, FE, MG, MN, SI, TI, VA, ZR
+  Фаза: CR3SI_A15, Компоненты: AL, CR, NB, SI, TI
+  Фаза: CUB_A15, Компоненты: AL, CR, MO, SI, TI
+  Фаза: CR5SI3, Компоненты: CR, SI
+  Фаза: CRSI, Компоненты: CR, SI
+  Фаза: CRSI2, Компоненты: CR, SI
+  Фаза: CUB_A13, Компоненты: AL, CR, FE, MG, MN, SI, TI, VA, ZR
+  Фаза: FCC_A1, Компоненты: AL, B, C, CE, CR, CU, FE, HF, LI, MG, MN, MO, N, NB, ND, NI, SI, SN, TA, TI, V, VA, W, Y, ZN, ZR
+  Фаза: HCP_A3, Компоненты: AL, B, C, CE, CR, CU, FE, HF, LI, MG, MN, MO, N, NB, ND, NI, SI, SN, TA, TI, V, VA, W, Y, ZN, ZR
+  Фаза: HCP_ZN, Компоненты: AL, CR, CU, MG, SI, SN, VA, ZN
+  Фаза: LAVES_C15, Компоненты: AL, CR, CU, MG, SI, TI, ZN, ZR
+
+ТDB файл: db\multicomponent-databases\iron-04.tdb
+
+Фазы с ('CR', 'SI') компонентами из ['SI', 'CR', 'CO']:
+  Фаза: LIQUID, Компоненты: C, CR, CU, FE, MG, MN, MO, N, NB, NI, SI, TI, V
+  Фаза: FCC_A1, Компоненты: C, CR, CU, FE, MG, MN, MO, N, NB, NI, SI, TI, V, VA
+  Фаза: A1_FCC, Компоненты: C, CR, CU, FE, MG, MN, MO, N, NB, NI, SI, TI, V, VA
+  Фаза: FCC_4SL, Компоненты: C, CR, CU, FE, MG, MN, MO, N, NB, NI, SI, TI, V, VA
+  Фаза: BCC_A2, Компоненты: C, CR, CU, FE, MG, MN, MO, N, NB, NI, SI, TI, V, VA
+  Фаза: A2_BCC, Компоненты: C, CR, CU, FE, MG, MN, MO, N, NB, NI, SI, TI, V, VA
+  Фаза: B2_BCC, Компоненты: C, CR, CU, FE, MG, MN, MO, N, NB, NI, SI, TI, V, VA
+  Фаза: HCP_A3, Компоненты: C, CR, CU, FE, MG, MN, MO, N, NB, NI, SI, TI, V, VA
+  Фаза: CBCC_A12, Компоненты: C, CR, CU, FE, MG, MN, MO, N, NB, NI, SI, TI, V, VA
+  Фаза: CUB_A13, Компоненты: C, CR, CU, FE, MG, MN, MO, N, NB, NI, SI, TI, V, VA
+  Фаза: CR3NI5SI2, Компоненты: CR, NI, SI
+  Фаза: CR5NI5SI3, Компоненты: CR, NI, SI
+  Фаза: CR3SI_A15, Компоненты: C, CR, FE, NI, SI, VA
+  Фаза: CR5SI3_D8M, Компоненты: CR, FE, SI
+  Фаза: CRSI2_C40, Компоненты: CR, SI
+  Фаза: C14_LAVES, Компоненты: CR, FE, MN, MO, NB, NI, SI, TI, V
+  Фаза: C15_LAVES, Компоненты: CR, CU, FE, MG, NB, SI, TI
+  Фаза: M6C_E93, Компоненты: C, CR, FE, MO, SI
+  Фаза: M5SI3_D88, Компоненты: C, CR, FE, MN, SI, VA
+  Фаза: M4SI3, Компоненты: CR, NI, SI
+  Фаза: MSI_B20, Компоненты: CR, FE, MN, NI, SI
+  Фаза: MU_D85, Компоненты: CR, FE, MN, MO, NB, NI, SI, TI, V
+  Фаза: NI5SI2, Компоненты: CR, NI, SI
+  Фаза: NI2SI_C37, Компоненты: CR, NI, SI
+  Фаза: SIGMA_D8B, Компоненты: CR, FE, MN, MO, NB, NI, SI, TI, V
+  Фаза: HIGH_SIGMA, Компоненты: CR, FE, MN, MO, NB, NI, SI, V
+
+ТDB файл: db\multicomponent-databases\mc_al_v2.032.pycalphad.tdb
+
+Фазы с ('CR', 'SI') компонентами из ['SI', 'CR', 'CO']:
+  Фаза: LIQUID, Компоненты: AL, CR, CU, FE, MG, MN, NI, SC, SI, TI, ZN, ZR
+  Фаза: FCC_A1, Компоненты: AL, CR, CU, FE, MG, MN, NI, SC, SI, TI, VA, ZN, ZR
+  Фаза: BCC_A2, Компоненты: AL, CR, CU, FE, MG, MN, NI, SC, SI, TI, VA, ZN, ZR
+  Фаза: HCP_A3, Компоненты: AL, CR, CU, FE, MG, MN, NI, SC, SI, TI, VA, ZN, ZR
+  Фаза: HCP_ZN, Компоненты: AL, CR, CU, FE, MG, MN, SI, VA, ZN
+  Фаза: CBCC_A12, Компоненты: AL, CR, CU, FE, MG, MN, SI, VA, ZR
+  Фаза: CUB_A13, Компоненты: AL, CR, CU, FE, MG, MN, SI, VA, ZR
+  Фаза: SI_DIAMOND_A4, Компоненты: AL, CR, MG, SI, TI, ZN
+  Фаза: AL4CR, Компоненты: AL, CR, CU, FE, MN, SI
+  Фаза: AL11CR2, Компоненты: AL, CR, MN, SI
+  Фаза: AL9CR3SI, Компоненты: AL, CR, SI
+  Фаза: ALCRSI_T3, Компоненты: AL, CR, SI
+  Фаза: AL13CR4SI4, Компоненты: AL, CR, SI
+  Фаза: AL58CR31SI11, Компоненты: AL, CR, SI
+  Фаза: AL13FE4, Компоненты: AL, CR, CU, FE, MN, NI, SI, VA
+  Фаза: ALCRFEMNSI_A, Компоненты: AL, CR, CU, FE, MN, SI
+  Фаза: ALFESI_T6, Компоненты: AL, CR, CU, FE, MN, SI
+  Фаза: ALCRSI, Компоненты: AL, CR, SI
+  Фаза: AL12MG2CR, Компоненты: AL, CR, MG, SI
+  Фаза: CR3SI, Компоненты: AL, CR, SI
+  Фаза: CR5SI3, Компоненты: CR, SI
+  Фаза: CRSI, Компоненты: CR, SI
+  Фаза: CRSI2, Компоненты: CR, SI
+  Фаза: SIGMA, Компоненты: CR, FE, MN, NI, SI, TI
+
+ТDB файл: db\multicomponent-databases\mpea-02b.tdb
+
+Фазы с ('CO', 'CR') компонентами из ['SI', 'CR', 'CO']:
+  Фаза: LIQUID, Компоненты: AL, C, CO, CR, FE, MN, NI
+  Фаза: FCC_A1, Компоненты: AL, C, CO, CR, FE, MN, NI, VA
+  Фаза: A1_FCC, Компоненты: AL, C, CO, CR, FE, MN, NI, VA
+  Фаза: FCC_4SL, Компоненты: AL, C, CO, CR, FE, MN, NI, VA
+  Фаза: BCC_A2, Компоненты: AL, C, CO, CR, FE, MN, NI, VA
+  Фаза: A2_BCC, Компоненты: AL, C, CO, CR, FE, MN, NI, VA
+  Фаза: B2_BCC, Компоненты: AL, C, CO, CR, FE, MN, NI, VA
+  Фаза: HCP_A3, Компоненты: AL, C, CO, CR, FE, MN, NI, VA
+  Фаза: CBCC_A12, Компоненты: AL, C, CO, CR, FE, MN, NI, VA
+  Фаза: CUB_A13, Компоненты: AL, C, CO, CR, FE, MN, NI, VA
+  Фаза: CR3C2_D510, Компоненты: C, CO, CR
+  Фаза: M23C6_D84, Компоненты: C, CO, CR, FE, MN, NI
+  Фаза: CEMENTITE_D011, Компоненты: C, CO, CR, FE, MN, NI
+  Фаза: M7C3_D101, Компоненты: C, CO, CR, FE, MN, NI
+  Фаза: SIGMA_D8B, Компоненты: AL, CO, CR, FE, MN, NI
+  Фаза: HIGH_SIGMA, Компоненты: AL, CO, CR, FE, MN, NI
+
+Файлы с ошибками при чтении:
+  db\Al-Cu-Y.tdb
+  db\Al-Mg_Zhong.tdb
+  db\alcuzr-viscosity.tdb
+  db\alni-espei.tdb
+  db\alzn_mey.tdb
+  db\mc_fe.tdb
+  db\nbre_liu.tdb
+  db\legacy\COST507.tdb
+  db\legacy\mc_al_v2.035.tdb
+  db\legacy\mc_al_v2037.tdb
+  db\legacy\mc_ni_v2036.tdb
+  db\legacy\solders.tdb
+  db\multicomponent-databases\PrecHiMn-04_2.pycalphad.tdb
